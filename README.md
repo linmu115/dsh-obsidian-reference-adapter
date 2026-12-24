@@ -79,3 +79,8 @@ pnpm pack --pack-destination .artifacts
 实现入口见 [Host 来源适配器](src/host/obsidian-source-adapter.ts)、[浏览器领取事务](src/client/annotation-consumer.ts)及[插件入口](src/index.ts)。版本变化见 [CHANGELOG](CHANGELOG.md)和[当前兼容说明](docs/changes/2026-09-15-graph-reference-lifecycle-cohort.md)。
 
 本次配套更新支持 Maintenance 的轻量引用目录，详见[兼容变更说明](docs/changes/2026-09-15-maintenance-reference-directory.md)。
+
+
+## 许可协议
+
+本项目的原创内容采用 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE)。第三方代码、数据及其他素材沿用各自的许可条款。
